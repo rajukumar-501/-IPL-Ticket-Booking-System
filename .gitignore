@@ -1,0 +1,13 @@
+# Executables and build output
+*.exe
+*.out
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
+
+# Editor / IDE metadata
+.vscode/
+.idea/
+*.log
